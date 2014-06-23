@@ -13,6 +13,9 @@ Frameworks
 
 Applications/Kernels/Benchmarks
 -------------------------------
+* Breadth-first search
+* ...
 
 Datasets
 --------
+* [Twitter](http://an.kaist.ac.kr/traces/WWW2010.html) (41M vertices, 1.8B edges)
