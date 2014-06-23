@@ -13,6 +13,7 @@ Frameworks
 
 Applications/Kernels/Benchmarks
 -------------------------------
+* Pagerank
 * Breadth-first search
 * ...
 
