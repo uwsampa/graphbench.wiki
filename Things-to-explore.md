@@ -15,6 +15,9 @@ Applications/Kernels/Benchmarks
 -------------------------------
 * Pagerank
 * Breadth-first search
+* Triangle counting
+* Betweenness centrality
+* Single-source shortest paths
 * ...
 
 Datasets
