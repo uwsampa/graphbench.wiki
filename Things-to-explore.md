@@ -22,4 +22,4 @@ Applications/Kernels/Benchmarks
 
 Datasets
 --------
-* [Twitter](http://an.kaist.ac.kr/traces/WWW2010.html) (41M vertices, 1.8B edges)
+* See the [[Datasets]] page.
