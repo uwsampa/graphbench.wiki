@@ -1,4 +1,4 @@
-(Hadoop)[http://apache.hadoop.org] is the widely-known open-source implementation of the [MapReduce](http://static.googleusercontent.com/media/research.google.com/es/us/archive/mapreduce-osdi04.pdf) programming model. Hadoop and MapReduce are generally not a good fit for graph algorithms, but they're so common it's worth 
+[Hadoop](http://apache.hadoop.org) is the widely-known open-source implementation of the [MapReduce](http://static.googleusercontent.com/media/research.google.com/es/us/archive/mapreduce-osdi04.pdf) programming model. Hadoop and MapReduce are generally not a good fit for graph algorithms, but they're so common it's worth 
 
 This page describes setting up Hadoop in its standalone, single-node mode. Setting up Hadoop and HDFS on a cluster are out of scope. 
 
