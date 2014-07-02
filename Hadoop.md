@@ -29,3 +29,6 @@ Now that you have a jar file, you may run it. Use a command like ```$HADOOP_PREF
 I believe there are better ways to do this, but here's a simple one. Run ```$HADOOP_PREFIX/bin/hadoop classpath```, and for each directory listed there, add all the jar files in that directory as "External JARs" in the Eclipse project build settings under the "Libraries" tab. That should allow you to write code using autocomplete and to export jar files (File->Export...->Java->JAR file) to be run from the command line.
 
 You may also run your code directly in Eclipse in standalone mode. Go to Run->Run Configurations... and create a new "Java Application" run configuration. On the "Main" tab, make sure the main class is set to your toplevel class, and on the "Arguments" tab add your command-line arguments to the "Program arguments" box. Then you can choose Run->Run As->Java Application and select the run configuration you just created. Your code should run.
+
+Here is a good video demonstrating how to install Hadoop (version 2.4.0)
+[[http://www.foilen.com/hadoop-2-4-0-installation-and-standalone-use]]
