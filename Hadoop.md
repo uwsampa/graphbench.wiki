@@ -8,6 +8,9 @@ You need a reasonably modern version of Java. Advice is [here](http://wiki.apach
 ## Getting Hadoop
 Go to [[http://hadoop.apache.org/releases.html]] and download the latest stable version. When this was written, that was version 2.4.1. You need only the ~15MB binary file named something like ```hadoop-2.4.1.tar.gz```, not the source file. Untar this somewhere with a command like ```tar xzvf hadoop-2.4.1-src.tar.gz```.
 
+Here is a good video demonstrating how to install Hadoop (version 2.4.0)
+[[http://www.foilen.com/hadoop-2-4-0-installation-and-standalone-use]]
+
 ## Configuring Hadoop
 No configuration is necessary for standalone mode. Set the environment variable ```HADOOP_PREFIX``` to the toplevel directory created by untarring the distribution.
 
@@ -30,5 +33,4 @@ I believe there are better ways to do this, but here's a simple one. Run ```$HAD
 
 You may also run your code directly in Eclipse in standalone mode. Go to Run->Run Configurations... and create a new "Java Application" run configuration. On the "Main" tab, make sure the main class is set to your toplevel class, and on the "Arguments" tab add your command-line arguments to the "Program arguments" box. Then you can choose Run->Run As->Java Application and select the run configuration you just created. Your code should run.
 
-Here is a good video demonstrating how to install Hadoop (version 2.4.0)
-[[http://www.foilen.com/hadoop-2-4-0-installation-and-standalone-use]]
+
