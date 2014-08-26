@@ -16,13 +16,13 @@ GraphBench has four components:
 ### About us
 
 GraphBench is a project of the University of Washington, Department of Computer Science and Engineering. Contributors include:
-* Cindy Yi
+* Cindy Xin Yi
 * Jake Sanders
-* Jacob Nelson
-* Brandon Holt
-* Brandon Myers
-* Luis Ceze
-* Mark Oskin
+* (Jacob Nelson)[http://homes.cs.washington.edu/~nelson]
+* (Brandon Holt)[http://homes.cs.washington.edu/~bholt]
+* (Brandon Myers)[http://homes.cs.washington.edu/~bdmyers]
+* (Luis Ceze)[http://homes.cs.washington.edu/~luisceze]
+* (Mark Oskin)[http://homes.cs.washington.edu/~oskin]
 * Simon Kahan
 
 This work is generously supported by Oracle Corporation and the National Science Foundation.
