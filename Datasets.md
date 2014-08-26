@@ -24,7 +24,12 @@ Some highlights:
 
 Synthetic data generators
 ---------
-Coming soon...
+Kronecker generator: [[https://github.com/uwsampa/grappa/blob/master/applications/util/convert/convert.cpp]]
+More coming soon....
+
+File formats
+-----
+The current core format is tab-delimited ASCII edge lists. More info coming soon....
 
 Other potential sources of datasets
 -------------------------
