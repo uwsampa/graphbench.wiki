@@ -8,9 +8,9 @@ This is a community effort! We need your help to build a representative and rele
 
 GraphBench has four components:
 * [[Kernel specifications]]
-* [[Datasets]]
+* [[Datasets]], [[Synthetic data generators]], and [[File formats]]
 * [[Reference implementations]]
-* [[Instructions on using Frameworks]] and [[Docker images]]
+* [Instructions on using Frameworks and Docker images](Frameworks)
 
 
 ### About us
