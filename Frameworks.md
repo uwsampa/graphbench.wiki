@@ -1,4 +1,4 @@
-Here are some links to help you get various graph processing toolkits working.
+Here are some links to help you get various graph processing frameworks working.
 
 ## Hadoop
 There are two ways to run Hadoop on a single machine. The first is in "standalone" mode, where Hadoop jobs are run directly in the JVM using data from the host filesystem, without going through the Hadoop scheduler or HDFS. We describe this on the [[Standalone-Hadoop]] page.
@@ -12,4 +12,4 @@ Here's a Docker image for Giraph: [[https://registry.hub.docker.com/u/uwsampa/gi
 Here's a Docker image for Spark: [[https://registry.hub.docker.com/u/sequenceiq/spark]].
 
 ## Grappa
-Here's a Docker image for Grappa: [[https://registry.hub.docker.com/u/uwsampa/grappa]].
+Here's a Docker image for Grappa: [[https://registry.hub.docker.com/u/uwsampa/grappa]]. More info on using it is at [the Grappa repo](https://github.com/uwsampa/grappa).
