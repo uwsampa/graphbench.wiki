@@ -22,6 +22,10 @@ Some highlights:
 * [A Friendster dataset of moderate size](http://snap.stanford.edu/data/com-Friendster.html). This is similar in size to the Twitter dataset mentioned previously: about 66M vertices and 1.8B edges.
 * [Wikipedia adminship election data](http://snap.stanford.edu/data/wiki-Elec.html). This is a bipartite graph of about 7K vertices and 114K edges.
 
+Synthetic data generators
+---------
+Coming soon...
+
 Other potential sources of datasets
 -------------------------
 We will continue to explore these and add more info on interesting ones.
