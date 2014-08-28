@@ -6,7 +6,7 @@ This page describes setting up Hadoop in its standalone, single-node mode. Setti
 You need a reasonably modern version of Java. Advice is [here](http://wiki.apache.org/hadoop/HadoopJavaVersions). Make sure the ```JAVA_HOME``` environment variable is set appropriately for your Java installation.
 
 ## Getting Hadoop
-Go to [[http://hadoop.apache.org/releases.html]] and download the latest stable version. When this was written, that was version 2.4.1. You need only the ~15MB binary file named something like ```hadoop-2.4.1.tar.gz```, not the source file. Untar this somewhere with a command like ```tar xzvf hadoop-2.4.1-src.tar.gz```.
+Go to [[http://hadoop.apache.org/releases.html]] and download the latest stable version. When this was written, that was version 2.4.1. You need only the ~132MB binary file named something like ```hadoop-2.4.1.tar.gz```, not the source file. Untar this somewhere with a command like ```tar xzvf hadoop-2.4.1-src.tar.gz```.
 
 ## Configuring Hadoop
 No configuration is necessary for standalone mode. Set the environment variable ```HADOOP_PREFIX``` to the toplevel directory created by untarring the distribution.
