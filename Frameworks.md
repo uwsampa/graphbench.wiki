@@ -17,3 +17,4 @@ Here's a Docker image for Grappa: [[https://registry.hub.docker.com/u/uwsampa/gr
 
 ## Green-Marl
 Here's the link to the github for Green-Marl: [[https://github.com/stanford-ppl/Green-Marl]].
+Here's the link to the graph generator for our standard input: [[https://github.com/uwsampa/graphbench/tree/master/Green-Marl]].
