@@ -10,6 +10,10 @@ Here's a Docker image for Giraph: [[https://registry.hub.docker.com/u/uwsampa/gi
 
 ## Spark
 Here's a Docker image for Spark: [[https://registry.hub.docker.com/u/sequenceiq/spark]].
+Here's the code for the graph generator for our standard input: [[https://github.com/uwsampa/graphbench/tree/master/Green-Marl]].
 
 ## Grappa
 Here's a Docker image for Grappa: [[https://registry.hub.docker.com/u/uwsampa/grappa]]. More info on using it is at [the Grappa repo](https://github.com/uwsampa/grappa).
+
+## Green-Marl
+Here's the link to the github for Green-Marl: [[https://github.com/stanford-ppl/Green-Marl]].
