@@ -13,17 +13,23 @@ GraphBench has four components:
 * [Instructions on using Frameworks and Docker images](Frameworks)
 
 
-### About us
+### Contributors
 
-GraphBench is a project of the University of Washington, Department of Computer Science and Engineering. Contributors include:
-* Cindy Xin Yi
-* Jake Sanders
-* [Jacob Nelson](http://homes.cs.washington.edu/~nelson)
-* [Brandon Holt](http://homes.cs.washington.edu/~bholt)
-* [Brandon Myers](http://homes.cs.washington.edu/~bdmyers)
-* [Luis Ceze](http://homes.cs.washington.edu/~luisceze)
-* [Mark Oskin](http://homes.cs.washington.edu/~oskin)
-* Simon Kahan
+GraphBench is hosted at the University of Washington, Department of Computer Science and Engineering, and includes contributions from:
+
+* Oracle
+** Hassan Chafi
+** Tim Harris
+
+* University of Washington
+** Cindy Xin Yi
+** Jake Sanders
+** [Jacob Nelson](http://homes.cs.washington.edu/~nelson)
+** [Brandon Holt](http://homes.cs.washington.edu/~bholt)
+** [Brandon Myers](http://homes.cs.washington.edu/~bdmyers)
+** [Luis Ceze](http://homes.cs.washington.edu/~luisceze)
+** [Mark Oskin](http://homes.cs.washington.edu/~oskin)
+** Simon Kahan
 
 This work is generously supported by Oracle Corporation and the National Science Foundation.
 
