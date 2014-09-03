@@ -18,18 +18,18 @@ GraphBench has four components:
 GraphBench is hosted at the University of Washington, Department of Computer Science and Engineering, and includes contributions from:
 
 * Oracle
-** Hassan Chafi
-** Tim Harris
+ * Hassan Chafi
+ * Tim Harris
 
 * University of Washington
-** Cindy Xin Yi
-** Jake Sanders
-** [Jacob Nelson](http://homes.cs.washington.edu/~nelson)
-** [Brandon Holt](http://homes.cs.washington.edu/~bholt)
-** [Brandon Myers](http://homes.cs.washington.edu/~bdmyers)
-** [Luis Ceze](http://homes.cs.washington.edu/~luisceze)
-** [Mark Oskin](http://homes.cs.washington.edu/~oskin)
-** Simon Kahan
+ * Cindy Xin Yi
+ * Jake Sanders
+ * [Jacob Nelson](http://homes.cs.washington.edu/~nelson)
+ * [Brandon Holt](http://homes.cs.washington.edu/~bholt)
+ * [Brandon Myers](http://homes.cs.washington.edu/~bdmyers)
+ * [Luis Ceze](http://homes.cs.washington.edu/~luisceze)
+ * [Mark Oskin](http://homes.cs.washington.edu/~oskin)
+ * Simon Kahan
 
 This work is generously supported by Oracle Corporation and the National Science Foundation.
 
