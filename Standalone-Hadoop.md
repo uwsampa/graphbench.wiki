@@ -3,7 +3,7 @@
 This page describes setting up Hadoop in its standalone, single-node mode. Setting up Hadoop and HDFS on a cluster are out of scope. Setting up a single-node "pseudo-distributed" hadoop is best done using Docker as described here: [[https://registry.hub.docker.com/u/sequenceiq/hadoop-docker]].
 
 ## Prerequisites
-You need a reasonably modern version of Java. Advice is [here](http://wiki.apache.org/hadoop/HadoopJavaVersions). Make sure the ```JAVA_HOME``` environment variable is set appropriately for your Java installation.
+You need a reasonably modern version of Java. Advice is [here](http://wiki.apache.org/hadoop/HadoopJavaVersions). Make sure the ```JAVA_HOME``` environment variable is set appropriately for your Java installation. Usually you can find the version in /usr/lib/jvm/ directory.
 
 ## Getting Hadoop
 Go to [[http://hadoop.apache.org/releases.html]] and download the latest stable version. When this was written, that was version 2.4.1. You need only the ~132MB binary file named something like ```hadoop-2.4.1.tar.gz```, not the source file. Untar this somewhere with a command like ```tar xzvf hadoop-2.4.1-src.tar.gz```.
