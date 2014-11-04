@@ -31,3 +31,12 @@ I believe there are better ways to do this, but here's a simple one. Run ```$HAD
 You may also run your code directly in Eclipse in standalone mode. Go to Run->Run Configurations... and create a new "Java Application" run configuration. On the "Main" tab, make sure the main class is set to your toplevel class, and on the "Arguments" tab add your command-line arguments to the "Program arguments" box. Then you can choose Run->Run As->Java Application and select the run configuration you just created. Your code should run.
 
 
+## Troubleshooting
+
+* With large dataset sizes, we were seeing failures in the InMemoryMerger
+
+```
+org.apache.hadoop.util.DiskChecker$DiskErrorException: Could not find any valid local directory for output/map_38.out
+```
+
+The problem turned out to be that Hadoop was storing temporary files in ```/tmp```, which was on a relatively small filesystem. We set ```hadoop.tmp.dir``` to point to a different filesystem in ```$HADOOP_HOME/etc/hadoop/core-site.xml``` and the problem was solved.
