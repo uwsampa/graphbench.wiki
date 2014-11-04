@@ -33,10 +33,17 @@ You may also run your code directly in Eclipse in standalone mode. Go to Run->Ru
 
 ## Troubleshooting
 
-* With large dataset sizes, we were seeing failures in the InMemoryMerger
+* With large dataset sizes, we were seeing failures in the InMemoryMerger that came from this exception:
 
 ```
-org.apache.hadoop.util.DiskChecker$DiskErrorException: Could not find any valid local directory for output/map_38.out
+org.apache.hadoop.util.DiskChecker$DiskErrorException:
+   Could not find any valid local directory for output/map_38.out
 ```
 
 The problem turned out to be that Hadoop was storing temporary files in ```/tmp```, which was on a relatively small filesystem. We set ```hadoop.tmp.dir``` to point to a different filesystem in ```$HADOOP_HOME/etc/hadoop/core-site.xml``` and the problem was solved.
+
+* Out of memory errors, or GC overhead limit reached errors: the JVM is running out of memory. Add an ```-Xmx``` clause to this line in ```$HADOOP_HOME/etc/hadoop/hadoop-env.sh``` like the following (for 64GB max heap size):
+
+```
+export HADOOP_CLIENT_OPTS="-Xmx64g $HADOOP_CLIENT_OPTS"
+```
