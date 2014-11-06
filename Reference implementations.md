@@ -1,5 +1,16 @@
 This page lists implementations of the GraphBench kernels:
 
+********************** BFS ***** SSSP **** PageRank *** TriangleCounting *** BC ***   
+Grappa ************ done ***** done ******* done ****************************************  
+Hadoop ************ done ******************* done ************* done ********************   
+Green Marl ******** done ***** done ******* done ************* done ********************  
+GraphLab ********** done ***** done ******* done ************* done ********************   
+Giraph ************************* done ******** done ************* done ********** done ****  
+Single-threaded *** done ***** done ******* done ************* done ********** done ****
+
+
+
+
 # BFS
 ### Grappa
 * Grappa-native BFS: [[https://github.com/uwsampa/grappa/blob/master/applications/nativegraph/bfs/bfs_queues.cpp]]
