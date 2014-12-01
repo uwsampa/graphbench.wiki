@@ -1,13 +1,15 @@
 This page lists implementations of the GraphBench kernels:
 
-********************** BFS ***** SSSP **** PageRank *** TriangleCounting *** BC    
-Grappa ************ done ***** done ******* done   
-Hadoop ************ done ******************* done ************* done    
-Green Marl ******** done ***** done ******* done ************* done   
-GraphLab ********** done ***** done ******* done ************* done    
-Giraph ************************* done ******** done ************* done ********** done   
-Single-threaded *** done ***** done ******* done ************* done ********** done 
-
+```sh
+                 BFS     SSSP     PageRank     TriangleCounting     BetweennessCentrality
+Grappa            *       *          *      
+Hadoop            *                  *                *     
+Green Marl        *       *          *                *
+GraphLab          *       *          *                *
+Giraph                    *          *                *                       *
+Single-threaded   *       *          *                *                       *
+PGX-Oracle        *       *          *                *                       *
+```
 
 
 
