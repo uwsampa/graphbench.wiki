@@ -6,6 +6,10 @@ GraphBench is a collection of graph kernels and datasets to aid graph-processing
 
 This is a community effort! We need your help to build a representative and relevant benchmark suite. Please [join our Google Group](http://groups.google.com/d/forum/graphbench), [clone our GitHub repo](https://github.com/uwsampa/graphbench), and contribute your favorite implementations and data sources!
 
+## What's inside
+
+GraphBench is not a traditional plug-and-play benchmark suite with a do-everything run script. Instead we provide components you can use to assemble your own evaluation strategy. We believe this is the right strategy given the diversity of graph frameworks out there.
+
 GraphBench has three components:
 * [Datasets and Synthetic data generators](https://github.com/uwsampa/graphbench/blob/master/data/README.md)
 * [[Reference implementations]]
