@@ -8,10 +8,6 @@ Some Hadoop programs don't work well without HDFS, though; in this case the easi
 ## Giraph
 Here's a Docker image for Giraph: [[https://registry.hub.docker.com/u/uwsampa/giraph-docker]].
 
-## Spark
-Here's a Docker image for Spark: [[https://registry.hub.docker.com/u/sequenceiq/spark]].
-Here's the code for the graph generator for our standard input: [[https://github.com/uwsampa/graphbench/tree/master/Green-Marl]].
-
 ## Grappa
 Here's a Docker image for Grappa: [[https://registry.hub.docker.com/u/uwsampa/grappa]]. More info on using it is at [the Grappa repo](https://github.com/uwsampa/grappa).
 
